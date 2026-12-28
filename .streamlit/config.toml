@@ -1,0 +1,21 @@
+[global]
+developmentMode = false
+
+[server]
+address = "localhost"
+allowedHosts = ["localhost", "127.0.0.1"]  # no other website can borrow this app
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#aa6ec8"
+backgroundColor = "#0f0f0f"
+secondaryBackgroundColor = "#1e1e1e"
+textColor = "#f0f0f0"
+font = "'Space Mono':https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap, monospace"
+headingFont = "Syne:https://fonts.googleapis.com/css2?family=Syne:wght@700;800&display=swap, sans-serif"

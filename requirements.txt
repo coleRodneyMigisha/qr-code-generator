@@ -1,0 +1,3 @@
+streamlit>=1.69  # older ones may ignore allowedHosts in .streamlit/config.toml
+qrcode>=8.0
+pillow>=11.0
